@@ -1,0 +1,13 @@
+.discount-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: green;
+      color: white;
+      padding: 5px;
+      border-radius: 5px;
+      font-size: 0.8rem;
+    }
+    .product-card {
+      position: relative;
+    }
